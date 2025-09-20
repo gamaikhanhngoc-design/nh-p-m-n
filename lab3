@@ -1,0 +1,65 @@
+# Lab 03 – UML Thiết kế (Use Case, Sequence Diagram)
+
+## 1. Mục tiêu
+Mô tả luồng tương tác chi tiết của hệ thống **Shop bán áo quần online** thông qua:
+- Use Case Diagram (UC)
+- Sequence Diagram (SQ)
+
+---
+
+## 2. Quy trình nghiệp vụ đã chọn
+**Ví dụ**: Khách hàng đặt mua sản phẩm
+
+---
+
+## 3. Các đối tượng tham gia (Actors)
+- **Khách hàng (Customer)**: người truy cập website/app để mua áo quần.
+- **Hệ thống Shop (System)**: website/app quản lý đơn hàng.
+- **Nhân viên kho (Warehouse Staff)**: chuẩn bị hàng để giao.
+- **Đơn vị vận chuyển (Shipper/Delivery Service)**: giao hàng cho khách.
+- **Ngân hàng/Payment Gateway**: xử lý thanh toán online.
+
+---
+
+## 4. Use Case Diagram (UC)
+- **Các Use Case chính**:
+  - Đăng ký / Đăng nhập
+  - Xem danh sách sản phẩm
+  - Thêm sản phẩm vào giỏ hàng
+  - Thanh toán
+  - Theo dõi đơn hàng
+  - Quản lý đơn hàng (dành cho Admin/Nhân viên)
+
+*(Chèn hình Use Case Diagram tại đây – file .png hoặc .pdf)*
+
+---
+
+## 5. Sequence Diagram (SQ)
+- **Quy trình “Đặt hàng & Thanh toán”** (ví dụ):
+  1. Customer chọn sản phẩm → thêm vào giỏ hàng.
+  2. Customer nhấn **Đặt hàng**.
+  3. System hiển thị thông tin giỏ hàng + yêu cầu nhập địa chỉ giao hàng.
+  4. Customer xác nhận thanh toán.
+  5. System gửi yêu cầu thanh toán đến **Payment Gateway**.
+  6. Payment Gateway phản hồi kết quả (thành công/thất bại).
+  7. Nếu thành công, System tạo **Đơn hàng** và thông báo cho Customer.
+  8. System chuyển thông tin đơn hàng cho **Warehouse Staff**.
+  9. Warehouse Staff chuẩn bị hàng và bàn giao cho **Shipper**.
+  10. Shipper giao hàng cho Customer.
+
+*(Chèn hình Sequence Diagram tại đây – file .png hoặc .pdf)*
+
+---
+
+## 6. Giải thích thông điệp trao đổi
+- **Yêu cầu thanh toán**: System → Payment Gateway
+- **Kết quả thanh toán**: Payment Gateway → System
+- **Xác nhận đơn hàng**: System → Customer
+- **Chuẩn bị & giao hàng**: System → Warehouse Staff → Shipper → Customer
+
+---
+
+## 7. Kết quả nộp
+- [ ] File Use Case Diagram (UC.png)
+- [ ] File Sequence Diagram (SQ.png)
+- [ ] File mô tả (Lab03_UML.md)
